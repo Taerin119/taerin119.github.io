@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9ZVXGCPGX4.com.taerin.tomato"],
+        "components": [
+          {
+            "/": "/r/*",
+            "comment": "Shared Steps record links"
+          }
+        ]
+      }
+    ]
+  }
+}
